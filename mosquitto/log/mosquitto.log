@@ -1,0 +1,58 @@
+1769830500: mosquitto version 2.0.22 starting
+1769830500: Config loaded from /mosquitto/config/mosquitto.conf.
+1769830500: Opening ipv4 listen socket on port 1883.
+1769830500: Opening ipv6 listen socket on port 1883.
+1769830500: Opening websockets listen socket on port 9001.
+1769830500: mosquitto version 2.0.22 running
+1769831128: New connection from 172.21.0.1:58660 on port 1883.
+1769831128: New client connected from 172.21.0.1:58660 as M5Stick-976e (p2, c1, k15).
+1769831160: New connection from ::1:37646 on port 1883.
+1769831160: New client connected from ::1:37646 as auto-7C5CD3DB-21E0-D5EE-D234-EA4E849585B2 (p2, c1, k60).
+1769831181: New connection from ::1:40612 on port 1883.
+1769831181: New client connected from ::1:40612 as auto-C6189A02-6172-4A73-FBA4-DB518D3EF4F3 (p2, c1, k60).
+1769831181: Client auto-C6189A02-6172-4A73-FBA4-DB518D3EF4F3 disconnected.
+1769831202: New connection from ::1:60798 on port 1883.
+1769831202: New client connected from ::1:60798 as auto-44618F74-6104-EE33-74FC-F1B2C52C7EFA (p2, c1, k60).
+1769831202: Client auto-44618F74-6104-EE33-74FC-F1B2C52C7EFA disconnected.
+1769831226: New connection from ::1:40016 on port 1883.
+1769831226: New client connected from ::1:40016 as auto-98D7D379-A725-1B04-78F7-CCB2C74BCF2C (p2, c1, k60).
+1769831226: Client auto-98D7D379-A725-1B04-78F7-CCB2C74BCF2C disconnected.
+1769831243: New connection from ::1:55384 on port 1883.
+1769831243: New client connected from ::1:55384 as auto-6AF0E01E-79A5-38C3-ED8C-69FC18E1BB59 (p2, c1, k60).
+1769831243: Client auto-6AF0E01E-79A5-38C3-ED8C-69FC18E1BB59 disconnected.
+1769831288: New connection from ::1:35768 on port 1883.
+1769831288: New client connected from ::1:35768 as auto-C725F4CC-1356-3405-51B1-C60D2EBB46E2 (p2, c1, k60).
+1769831288: Client auto-C725F4CC-1356-3405-51B1-C60D2EBB46E2 disconnected.
+1769831376: Client M5Stick-976e has exceeded timeout, disconnecting.
+1769831432: New connection from 172.21.0.1:47130 on port 1883.
+1769831432: New client connected from 172.21.0.1:47130 as M5Stick-2fa3 (p2, c1, k15).
+1769831438: New connection from ::1:43286 on port 1883.
+1769831438: New client connected from ::1:43286 as auto-314457C9-FB56-60CE-AE71-A20447684FF9 (p2, c1, k60).
+1769831438: Client auto-314457C9-FB56-60CE-AE71-A20447684FF9 disconnected.
+1769831650: Client M5Stick-2fa3 has exceeded timeout, disconnecting.
+1769831718: New connection from 172.21.0.1:49144 on port 1883.
+1769831718: New client connected from 172.21.0.1:49144 as M5Stick-2572 (p2, c1, k15).
+1769831719: New connection from ::1:37382 on port 1883.
+1769831719: New client connected from ::1:37382 as auto-35846B96-3E61-31EC-5665-8FE961CC4FDF (p2, c1, k60).
+1769831719: Client auto-35846B96-3E61-31EC-5665-8FE961CC4FDF disconnected.
+1769831747: New connection from ::1:44062 on port 1883.
+1769831747: New client connected from ::1:44062 as auto-7301E45A-5DE9-EE99-20D8-D513B4494563 (p2, c1, k60).
+1769831747: Client auto-7301E45A-5DE9-EE99-20D8-D513B4494563 disconnected.
+1769831788: New connection from ::1:59002 on port 1883.
+1769831788: New client connected from ::1:59002 as auto-8FD3DB96-EF3F-3A0C-A4FB-CC37B8316286 (p2, c1, k60).
+1769831788: Client auto-8FD3DB96-EF3F-3A0C-A4FB-CC37B8316286 disconnected.
+1769831810: New connection from ::1:43506 on port 1883.
+1769831810: New client connected from ::1:43506 as auto-409F4AAC-C97D-5C26-F019-DEC0AB685580 (p2, c1, k60).
+1769831810: Client auto-409F4AAC-C97D-5C26-F019-DEC0AB685580 disconnected.
+1769831820: New connection from ::1:40788 on port 1883.
+1769831820: New client connected from ::1:40788 as auto-7E9830D9-3889-BFDC-8F9B-25AD59CACC62 (p2, c1, k60).
+1769831820: Client auto-7E9830D9-3889-BFDC-8F9B-25AD59CACC62 disconnected.
+1769831867: New connection from ::1:33802 on port 1883.
+1769831867: New client connected from ::1:33802 as auto-A1459B06-7883-27AD-4F6B-5CB8E783CA04 (p2, c1, k60).
+1769831867: Client auto-A1459B06-7883-27AD-4F6B-5CB8E783CA04 disconnected.
+1769831875: New connection from ::1:46630 on port 1883.
+1769831875: New client connected from ::1:46630 as auto-6F974512-1E92-9D14-3C32-4F645C5D24DC (p2, c1, k60).
+1769831875: Client auto-6F974512-1E92-9D14-3C32-4F645C5D24DC disconnected.
+1769831988: New connection from ::1:41312 on port 1883.
+1769831988: New client connected from ::1:41312 as auto-1E1CB41E-ADB1-820F-0972-74592ED1E184 (p2, c1, k60).
+1769831988: Client auto-1E1CB41E-ADB1-820F-0972-74592ED1E184 disconnected.
